@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.railpack.com",
   "deploy": {
-    "aptPackages": ["...", "ca-certificates", "curl", "wget", "apt", "openssl", "zlib1g"]
+    "aptPackages": ["...", "ca-certificates", "curl", "wget", "apt", "openssl", "zlib1g", "libc6", "libc-bin", "libc-l10n", "locales", "passwd", "login.defs"]
   }
 }
